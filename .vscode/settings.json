@@ -1,6 +1,0 @@
-{
-    "java.project.referencedLibraries": [
-        "lib/**/*.jar",
-        "c:\\Program Files\\MySQL\\Connector ODBC 8.0\\plugin\\mysql-connector-j-8.0.31\\mysql-connector-j-8.0.31.jar"
-    ]
-}
